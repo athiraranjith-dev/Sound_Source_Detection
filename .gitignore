@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+
+# model files
+*.ckpt
+*.pt
+pretrained_models/
+
+# notebooks
+.ipynb_checkpoints/
+
+# logs & data
+*.xlsx
+*.log
+
+# environment
+.env
+
+# system files
+.DS_Store
